@@ -1,0 +1,39 @@
+.fe-empty {
+  width: 100%;
+  padding: 48px 24px;
+  border-radius: 12px;
+  background: white;
+  text-align: center;
+}
+
+.fe-empty__icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 16px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #edf5f1;
+  color: var(--fnb-accent, #087f6e);
+}
+
+.fe-empty__title {
+  margin: 0 0 9px;
+  font-size: 19px;
+  color: var(--fnb-ink, #1b2933);
+}
+
+.fe-empty__description {
+  max-width: 520px;
+  margin: 0 auto;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--fnb-muted, #74818a);
+}
+
+.fe-empty__actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
