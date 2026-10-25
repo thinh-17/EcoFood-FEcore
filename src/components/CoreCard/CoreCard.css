@@ -1,0 +1,121 @@
+.fe-card {
+  background: var(--fnb-paper, #fff);
+  border: 1px solid var(--fnb-line, #e9eded);
+  border-radius: 12px;
+  padding: 20px 22px;
+}
+
+.fe-card + .fe-card {
+  margin-top: 20px;
+}
+
+.fe-card__title {
+  margin: 0 0 4px;
+  font-size: 16px;
+  color: var(--fnb-ink, #1b2933);
+}
+
+.fe-card__description {
+  margin: 0 0 14px;
+  font-size: 12px;
+  color: var(--fnb-muted, #74818a);
+}
+
+/*
+ * Generic text-input look (same chrome TenantOnboardingPage's own
+ * `.tob-field input` used) — not CoreCard-specific, just kept in this file
+ * since there's no dedicated CoreInput component yet.
+ */
+.fe-input {
+  border: 1px solid var(--fnb-line, #e9eded);
+  border-radius: 8px;
+  padding: 9px 11px;
+  font-size: 13px;
+  background: #fff;
+  color: var(--fnb-ink, #1b2933);
+  font: inherit;
+}
+
+.fe-input:focus {
+  border-color: var(--fnb-accent, #087f6e);
+  outline: none;
+}
+
+.fe-input:disabled {
+  background: #f4f7f6;
+  color: var(--fnb-muted, #74818a);
+  cursor: not-allowed;
+}
+
+/* Label-above-input stack — same convention TenantOnboardingPage's own
+   `.tob-field` used, promoted here so every form reuses one definition. */
+.fe-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--fnb-ink, #1b2933);
+}
+
+.fe-field__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 20px;
+}
+
+@media (max-width: 480px) {
+  .fe-field__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.fe-radio-group {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.fe-radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/*
+ * Generic read-only "label/value" detail grid — the layout DCMP's own
+ * tenant-information-dialog uses for its grouped field sections (minus the
+ * form inputs, since this is for read-only popups). Two columns on wider
+ * screens, collapses to one on narrow ones.
+ */
+.fe-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px 18px;
+}
+
+@media (max-width: 480px) {
+  .fe-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.fe-detail-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fe-detail-field__label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: var(--fnb-muted, #74818a);
+}
+
+.fe-detail-field__value {
+  font-size: 14px;
+  color: var(--fnb-ink, #1b2933);
+}

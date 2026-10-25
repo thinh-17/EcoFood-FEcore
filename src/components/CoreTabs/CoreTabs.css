@@ -1,0 +1,27 @@
+.fe-tabs {
+  display: flex;
+  gap: 24px;
+  border-bottom: 1px solid #eef2f0;
+  margin-bottom: 20px;
+}
+
+.fe-tabs__tab {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 10px 2px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--fnb-muted, #74818a);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+
+.fe-tabs__tab:hover {
+  color: var(--fnb-ink, #1b2933);
+}
+
+.fe-tabs__tab--active {
+  color: var(--fnb-accent, #087f6e);
+  border-bottom-color: var(--fnb-accent, #087f6e);
+}
