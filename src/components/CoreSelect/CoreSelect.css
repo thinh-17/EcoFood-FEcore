@@ -1,0 +1,26 @@
+.fe-select {
+  border: 1px solid var(--fnb-line, #e9eded);
+  border-radius: 8px;
+  padding: 9px 11px;
+  font-size: 13px;
+  background: #fff;
+  color: var(--fnb-ink, #1b2933);
+  font: inherit;
+  width: 100%;
+  cursor: pointer;
+}
+
+.fe-select:hover:not(:disabled) {
+  background: #f2f4f3;
+}
+
+.fe-select:focus {
+  border-color: var(--fnb-accent, #087f6e);
+  outline: none;
+}
+
+.fe-select:disabled {
+  background: #f4f7f6;
+  color: var(--fnb-muted, #74818a);
+  cursor: not-allowed;
+}
