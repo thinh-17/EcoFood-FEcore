@@ -1,0 +1,107 @@
+.fe-multiselect {
+  position: relative;
+}
+
+.fe-multiselect__trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border: 1px solid var(--fnb-line, #e9eded);
+  border-radius: 8px;
+  padding: 9px 11px;
+  background: #fff;
+  font: inherit;
+  font-size: 13px;
+  color: var(--fnb-ink, #1b2933);
+  cursor: pointer;
+  text-align: left;
+}
+
+.fe-multiselect__trigger:hover:not(:disabled) {
+  background: #f2f4f3;
+}
+
+.fe-multiselect__trigger:disabled {
+  background: #f4f7f6;
+  color: var(--fnb-muted, #74818a);
+  cursor: not-allowed;
+}
+
+.fe-multiselect__trigger-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fe-multiselect__chevron {
+  color: var(--fnb-muted, #74818a);
+  flex-shrink: 0;
+}
+
+.fe-multiselect__panel {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 20;
+  background: #fff;
+  border: 1px solid var(--fnb-line, #e9eded);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(16, 24, 22, 0.14);
+  overflow: hidden;
+}
+
+.fe-multiselect__search {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid var(--fnb-line, #e9eded);
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.fe-multiselect__search:focus {
+  border-bottom-color: var(--fnb-accent, #087f6e);
+}
+
+.fe-multiselect__list {
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.fe-multiselect__empty {
+  padding: 12px;
+  color: var(--fnb-muted, #74818a);
+  font-size: 13px;
+}
+
+.fe-multiselect__option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--fnb-ink, #1b2933);
+}
+
+.fe-multiselect__option:hover {
+  background: #f2f4f3;
+}
+
+.fe-multiselect__option--checked {
+  background: var(--fnb-accent-soft, #e6f4f1);
+  color: var(--fnb-accent, #087f6e);
+  font-weight: 600;
+}
+
+.fe-multiselect__option input[type="checkbox"] {
+  accent-color: var(--fnb-accent, #087f6e);
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}

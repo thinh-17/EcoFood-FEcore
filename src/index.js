@@ -7,6 +7,8 @@ export { CoreModal } from "./components/CoreModal/CoreModal.jsx";
 export { CoreCard } from "./components/CoreCard/CoreCard.jsx";
 export { CoreTabs } from "./components/CoreTabs/CoreTabs.jsx";
 export { CoreFormActions } from "./components/CoreFormActions/CoreFormActions.jsx";
+export { CoreSelect } from "./components/CoreSelect/CoreSelect.jsx";
+export { CoreMultiSelect } from "./components/CoreMultiSelect/CoreMultiSelect.jsx";
 
 // hooks
 export { useDisclosure } from "./hooks/useDisclosure.js";
