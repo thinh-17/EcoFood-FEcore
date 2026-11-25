@@ -31,13 +31,15 @@
 }
 
 .fe-expansion-panel__chevron {
-  color: var(--fnb-muted, #74818a);
-  font-size: 12px;
+  color: var(--fnb-ink, #1b2933);
   flex-shrink: 0;
+  transition: transform 150ms ease;
+}
+
+.fe-expansion-panel__chevron--expanded {
+  transform: rotate(180deg);
 }
 
 .fe-expansion-panel__body {
-  padding: 0 20px 20px;
-  border-top: 1px solid var(--fnb-line, #e9eded);
-  padding-top: 16px;
+  padding: 0 24px 24px;
 }
