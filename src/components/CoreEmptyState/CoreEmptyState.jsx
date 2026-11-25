@@ -2,7 +2,7 @@ import "./CoreEmptyState.css";
 
 export function CoreEmptyState({
   icon: Icon,
-  title = "Chưa có dữ liệu",
+  title = "No data yet",
   description,
   children,
   className = "",
