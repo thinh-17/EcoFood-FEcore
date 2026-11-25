@@ -1,26 +1,126 @@
 .fe-select {
+  position: relative;
+  width: 100%;
+}
+
+.fe-select__trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
   border: 1px solid var(--fnb-line, #e9eded);
   border-radius: 8px;
   padding: 9px 11px;
-  font-size: 13px;
   background: #fff;
-  color: var(--fnb-ink, #1b2933);
   font: inherit;
-  width: 100%;
+  font-size: 13px;
+  color: var(--fnb-ink, #1b2933);
   cursor: pointer;
+  text-align: left;
 }
 
-.fe-select:hover:not(:disabled) {
+.fe-select__trigger:hover:not(:disabled) {
   background: #f2f4f3;
 }
 
-.fe-select:focus {
-  border-color: var(--fnb-accent, #087f6e);
-  outline: none;
+.fe-select__trigger:focus-visible {
+  outline: 2px solid var(--fnb-accent, #087f6e);
+  outline-offset: 1px;
 }
 
-.fe-select:disabled {
+.fe-select__trigger:disabled {
   background: #f4f7f6;
   color: var(--fnb-muted, #74818a);
   cursor: not-allowed;
+}
+
+.fe-select__trigger-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fe-select__trigger-text--placeholder {
+  color: var(--fnb-muted, #74818a);
+}
+
+.fe-select__clear {
+  flex-shrink: 0;
+  color: var(--fnb-muted, #74818a);
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 2px;
+}
+
+.fe-select__clear:hover {
+  color: var(--fnb-ink, #1b2933);
+}
+
+.fe-select__chevron {
+  color: var(--fnb-muted, #74818a);
+  flex-shrink: 0;
+}
+
+.fe-select__panel {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 20;
+  background: #fff;
+  border: 1px solid var(--fnb-line, #e9eded);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(16, 24, 22, 0.14);
+  overflow: hidden;
+}
+
+.fe-select__search {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid var(--fnb-line, #e9eded);
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.fe-select__search:focus {
+  border-bottom-color: var(--fnb-accent, #087f6e);
+}
+
+.fe-select__list {
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.fe-select__empty {
+  padding: 12px;
+  color: var(--fnb-muted, #74818a);
+  font-size: 13px;
+}
+
+.fe-select__option {
+  display: block;
+  width: 100%;
+  border: 0;
+  background: none;
+  text-align: left;
+  padding: 10px 12px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  color: var(--fnb-ink, #1b2933);
+}
+
+.fe-select__option:hover {
+  background: #f2f4f3;
+}
+
+.fe-select__option--selected {
+  background: var(--fnb-accent-soft, #e6f4f1);
+  color: var(--fnb-accent, #087f6e);
+  font-weight: 600;
 }

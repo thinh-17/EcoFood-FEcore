@@ -1,0 +1,45 @@
+.fe-expansion-panel {
+  background: var(--fnb-paper, #fff);
+  border: 1px solid var(--fnb-line, #e9eded);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.fe-expansion-panel + .fe-expansion-panel {
+  margin-top: 16px;
+}
+
+.fe-expansion-panel__header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border: 0;
+  background: transparent;
+  padding: 18px 20px;
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+  color: inherit;
+}
+
+.fe-expansion-panel__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--fnb-ink, #1b2933);
+}
+
+.fe-expansion-panel__chevron {
+  color: var(--fnb-ink, #1b2933);
+  flex-shrink: 0;
+  transition: transform 150ms ease;
+}
+
+.fe-expansion-panel__chevron--expanded {
+  transform: rotate(180deg);
+}
+
+.fe-expansion-panel__body {
+  padding: 0 24px 24px;
+}

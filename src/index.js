@@ -9,6 +9,8 @@ export { CoreTabs } from "./components/CoreTabs/CoreTabs.jsx";
 export { CoreFormActions } from "./components/CoreFormActions/CoreFormActions.jsx";
 export { CoreSelect } from "./components/CoreSelect/CoreSelect.jsx";
 export { CoreMultiSelect } from "./components/CoreMultiSelect/CoreMultiSelect.jsx";
+export { CoreToggle } from "./components/CoreToggle/CoreToggle.jsx";
+export { CoreExpansionPanel } from "./components/CoreExpansionPanel/CoreExpansionPanel.jsx";
 
 // hooks
 export { useDisclosure } from "./hooks/useDisclosure.js";

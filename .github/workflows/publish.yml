@@ -1,0 +1,49 @@
+name: Publish to GitHub Packages
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Setup Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '20'
+          cache: npm
+          # Matches the "publishConfig"."registry" in package.json — writes
+          # an .npmrc whose auth line reads NODE_AUTH_TOKEN (always that
+          # name, regardless of which secret actually supplies it below).
+          registry-url: 'https://npm.pkg.github.com'
+          scope: '@thinh-17'
+
+      # Plain `npm ci` — unlike EcoFood-FE's own CI, this package has no
+      # private scoped dependency of its own to pull from GitHub Packages,
+      # so no NODE_AUTH_TOKEN is needed for install, only for the publish
+      # step below.
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      # GitHub Packages (npm) rejects this with a 409 if the version in
+      # package.json was already published — expected, not a workflow bug:
+      # versions are immutable, so every merge that should publish a new
+      # artifact must also bump "version" in package.json first (same
+      # convention as Eco_Core's own publish.yml).
+      - name: Publish
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm publish
