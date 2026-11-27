@@ -1,0 +1,4 @@
+.fe-back-button { display: inline-flex; align-items: center; gap: 8px; min-height: 34px; padding: 6px 10px; border: 1px solid var(--fnb-line, #e5eaf1); border-radius: 7px; color: var(--fnb-muted, #64748b); background: var(--fnb-paper, white); text-decoration: none; font: inherit; font-size: 13px; font-weight: 500; }
+.fe-back-button:hover:not(:disabled):not([aria-disabled="true"]) { color: var(--fnb-accent, #075acd); background: var(--fnb-accent-soft, #e8f1fd); border-color: #c6dafa; }
+.fe-back-button:disabled, .fe-back-button[aria-disabled="true"] { opacity: .5; cursor: not-allowed; }
+.fe-back-button:focus-visible { outline: 2px solid var(--fnb-accent, #075acd); outline-offset: 3px; }

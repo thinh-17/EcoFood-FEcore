@@ -1,0 +1,20 @@
+.fe-loading { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; min-width: 0; padding: 40px 24px; color: var(--fnb-ink, #17263b); text-align: center; }
+.fe-loading--page { min-height: min(560px, 70dvh); }
+.fe-loading--section { min-height: 220px; }
+.fe-loading__indicator { display: grid; place-items: center; flex-shrink: 0; width: 56px; height: 56px; border-radius: 12px; background: var(--fnb-primary-light, #e8f1fd); color: var(--fnb-accent, #075acd); }
+.fe-loading__indicator svg { width: 28px; height: 28px; animation: fe-loading-spin 1.1s linear infinite; }
+.fe-loading__indicator circle { stroke: currentColor; stroke-width: 2; opacity: .15; }
+.fe-loading__indicator path { stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.fe-loading__copy { max-width: 360px; }
+.fe-loading__title { display: block; font-size: 17px; line-height: 1.5; font-weight: 600; }
+.fe-loading__description { display: block; margin: 6px 0 0; color: var(--fnb-muted, #64748b); font-size: 13px; line-height: 1.7; }
+.fe-loading__preview { display: grid; gap: 8px; width: min(200px, 100%); }
+.fe-loading__preview span { height: 7px; border-radius: 4px; background: var(--fnb-line, #e5eaf1); }
+.fe-loading__preview span:nth-child(2) { width: 85%; }.fe-loading__preview span:nth-child(3) { width: 60%; }
+.fe-loading--inline { display: inline-flex; flex-direction: row; justify-content: flex-start; gap: 8px; min-height: 0; padding: 4px 0; text-align: left; vertical-align: middle; }
+.fe-loading--inline .fe-loading__indicator { width: 20px; height: 20px; background: transparent; }
+.fe-loading--inline .fe-loading__indicator svg { width: 18px; height: 18px; }
+.fe-loading--inline .fe-loading__title { font-size: 13px; font-weight: 500; color: var(--fnb-muted, #64748b); }
+@keyframes fe-loading-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .fe-loading__indicator svg { animation: none; } }
+@media (max-width: 480px) { .fe-loading { padding: 32px 16px; }.fe-loading--inline { padding: 4px 0; }.fe-loading--page { min-height: 360px; }.fe-loading__title { font-size: 16px; } }

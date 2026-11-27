@@ -23,7 +23,7 @@ export function CoreButton({
         className,
       ].filter(Boolean).join(" ")}
     >
-      {loading ? "Processing..." : children}
+      {loading ? "Processing…" : children}
     </button>
   );
 }

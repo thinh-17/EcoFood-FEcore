@@ -1,6 +1,8 @@
 import { flexRender, getCoreRowModel, useReactTable } from "@tanstack/react-table";
 
 import { CoreEmptyState } from "../CoreEmptyState/CoreEmptyState.jsx";
+import { CorePagination } from "../CorePagination/CorePagination.jsx";
+import { CoreLoadingState } from "../CoreLoadingState/CoreLoadingState.jsx";
 import "./CoreTable.css";
 
 /**
@@ -92,7 +94,7 @@ export function CoreTable({
           {loading ? (
             <tr>
               <td className="fe-table__status" colSpan={columns.length}>
-                Loading…
+                <CoreLoadingState title="Loading records" />
               </td>
             </tr>
           ) : rows.length === 0 ? (
@@ -120,27 +122,8 @@ export function CoreTable({
       </table>
 
       {onPageChange && (
-        <div className="fe-table__pagination">
-          <button
-            type="button"
-            className="fe-table__page-btn"
-            disabled={page <= 0}
-            onClick={() => onPageChange(page - 1)}
-          >
-            Prev
-          </button>
-          <span className="fe-table__page-info">
-            Page {page + 1} / {totalPages} · {totalElements} total
-          </span>
-          <button
-            type="button"
-            className="fe-table__page-btn"
-            disabled={page + 1 >= totalPages}
-            onClick={() => onPageChange(page + 1)}
-          >
-            Next
-          </button>
-        </div>
+        <CorePagination page={page} totalPages={totalPages} totalElements={totalElements} onPageChange={onPageChange}
+          className="fe-table__pagination--embedded" />
       )}
     </div>
   );
