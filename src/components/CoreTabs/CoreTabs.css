@@ -1,27 +1,5 @@
-.fe-tabs {
-  display: flex;
-  gap: 24px;
-  border-bottom: 1px solid #eef2f0;
-  margin-bottom: 20px;
-}
-
-.fe-tabs__tab {
-  border: none;
-  background: transparent;
-  cursor: pointer;
-  padding: 10px 2px 14px;
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--fnb-muted, #74818a);
-  border-bottom: 2px solid transparent;
-  margin-bottom: -1px;
-}
-
-.fe-tabs__tab:hover {
-  color: var(--fnb-ink, #1b2933);
-}
-
-.fe-tabs__tab--active {
-  color: var(--fnb-accent, #087f6e);
-  border-bottom-color: var(--fnb-accent, #087f6e);
-}
+.fe-tabs { display: flex; gap: 24px; max-width: 100%; overflow-x: auto; border-bottom: 1px solid var(--fnb-line, #e5eaf1); margin-bottom: 24px; }
+.fe-tabs__tab { flex-shrink: 0; border: 0; background: transparent; cursor: pointer; padding: 12px 0; font: inherit; font-size: 14px; font-weight: 500; color: var(--fnb-muted, #64748b); border-bottom: 2px solid transparent; white-space: nowrap; }
+.fe-tabs__tab:hover { color: var(--fnb-accent, #075acd); }
+.fe-tabs__tab--active { color: var(--fnb-accent, #075acd); border-bottom-color: var(--fnb-accent, #075acd); font-weight: 600; }
+.fe-tabs__tab:focus-visible { outline: 2px solid var(--fnb-accent, #075acd); outline-offset: -3px; }

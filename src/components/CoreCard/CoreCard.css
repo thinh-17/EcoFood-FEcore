@@ -1,6 +1,6 @@
 .fe-card {
   background: var(--fnb-paper, #fff);
-  border: 1px solid var(--fnb-line, #e9eded);
+  border: 1px solid var(--fnb-line, #e5eaf1);
   border-radius: 12px;
   padding: 20px 22px;
 }
@@ -12,13 +12,13 @@
 .fe-card__title {
   margin: 0 0 4px;
   font-size: 16px;
-  color: var(--fnb-ink, #1b2933);
+  color: var(--fnb-ink, #17263b);
 }
 
 .fe-card__description {
   margin: 0 0 14px;
   font-size: 12px;
-  color: var(--fnb-muted, #74818a);
+  color: var(--fnb-muted, #64748b);
 }
 
 /*
@@ -27,23 +27,23 @@
  * since there's no dedicated CoreInput component yet.
  */
 .fe-input {
-  border: 1px solid var(--fnb-line, #e9eded);
+  border: 1px solid var(--fnb-line, #e5eaf1);
   border-radius: 8px;
   padding: 9px 11px;
   font-size: 13px;
   background: #fff;
-  color: var(--fnb-ink, #1b2933);
+  color: var(--fnb-ink, #17263b);
   font: inherit;
 }
 
 .fe-input:focus {
-  border-color: var(--fnb-accent, #087f6e);
+  border-color: var(--fnb-accent, #075acd);
   outline: none;
 }
 
 .fe-input:disabled {
-  background: #f4f7f6;
-  color: var(--fnb-muted, #74818a);
+  background: #f4f7fb;
+  color: var(--fnb-muted, #64748b);
   cursor: not-allowed;
 }
 
@@ -54,7 +54,7 @@
   flex-direction: column;
   gap: 6px;
   font-size: 13px;
-  color: var(--fnb-ink, #1b2933);
+  color: var(--fnb-ink, #17263b);
 }
 
 .fe-field__grid {
@@ -112,10 +112,19 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.4px;
-  color: var(--fnb-muted, #74818a);
+  color: var(--fnb-muted, #64748b);
 }
 
 .fe-detail-field__value {
   font-size: 14px;
-  color: var(--fnb-ink, #1b2933);
+  color: var(--fnb-ink, #17263b);
 }
+
+.fe-card { min-width: 0; padding: 24px; border-radius: var(--fnb-radius, 8px); box-shadow: none; }
+.fe-card__description, .fe-field { font-size: 14px; }
+.fe-input { min-height: 40px; max-width: 100%; font-size: 14px; }
+.fe-input[readonly] { background: var(--fnb-canvas, #f4f7fb); color: var(--fnb-muted, #64748b); }
+.fe-input:focus-visible { outline: 2px solid var(--fnb-accent, #075acd); outline-offset: 2px; }
+.fe-detail-field__value { overflow-wrap: anywhere; }
+.fe-field__grid, .fe-detail-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 640px) { .fe-field__grid, .fe-detail-grid { grid-template-columns: minmax(0, 1fr); }.fe-card { padding: 16px; }.fe-radio-group { flex-wrap: wrap; } }

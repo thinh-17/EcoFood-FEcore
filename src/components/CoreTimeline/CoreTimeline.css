@@ -1,0 +1,13 @@
+.fe-timeline { list-style: none; padding: 0; margin: 0; }
+.fe-timeline__item { position: relative; display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 16px; padding-bottom: 28px; }
+.fe-timeline__item:not(:last-child)::before { content: ''; position: absolute; top: 36px; left: 15px; bottom: 4px; width: 1px; background: var(--fnb-line, #e5eaf1); }
+.fe-timeline__item:last-child { padding-bottom: 0; }
+.fe-timeline__icon { display: grid; place-items: center; width: 32px; height: 32px; border: 1px solid #d9e7fa; border-radius: 50%; color: var(--fnb-accent, #075acd); background: #f0f6ff; }
+.fe-timeline__item--success .fe-timeline__icon { color: #15803d; background: #f0fdf4; border-color: #dcfce7; }
+.fe-timeline__item--warning .fe-timeline__icon { color: #92400e; background: #fffbeb; border-color: #fef3c7; }
+.fe-timeline__item--error .fe-timeline__icon { color: #b91c1c; background: #fef2f2; border-color: #fee2e2; }
+.fe-timeline__content { min-width: 0; padding-top: 3px; }
+.fe-timeline__meta { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px 16px; }
+.fe-timeline__meta strong { font-size: 14px; font-weight: 600; }.fe-timeline__meta time { font-size: 12px; color: var(--fnb-muted, #64748b); }
+.fe-timeline__empty { color: var(--fnb-muted, #64748b); font-size: 13px; }
+@media (max-width: 600px) { .fe-timeline__item { gap: 12px; }.fe-timeline__meta { flex-direction: column; } }

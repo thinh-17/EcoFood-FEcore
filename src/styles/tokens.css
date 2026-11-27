@@ -1,0 +1,19 @@
+/* EcoFood enterprise theme. Consumers may override these public CSS tokens. */
+:root {
+  --fnb-ink: #17263b;
+  --fnb-muted: #64748b;
+  --fnb-text-muted: #94a3b8;
+  --fnb-accent: #075acd;
+  --fnb-accent-hover: #064cb1;
+  --fnb-accent-soft: #e8f1fd;
+  --fnb-sidebar: #eff3f9;
+  --fnb-canvas: #f4f7fb;
+  --fnb-paper: #fff;
+  --fnb-line: #e5eaf1;
+  --fnb-success: #16a34a;
+  --fnb-warning: #d97706;
+  --fnb-error: #dc2626;
+  --fnb-error-soft: #fef2f2;
+  --fnb-info: #2563eb;
+  --fnb-radius: 8px;
+}

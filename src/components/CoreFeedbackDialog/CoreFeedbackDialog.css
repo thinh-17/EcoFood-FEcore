@@ -1,0 +1,8 @@
+.fe-feedback-root .fe-modal-overlay { z-index: 2000; }
+.fe-feedback-dialog__icon { display: grid; place-items: center; width: 48px; height: 48px; margin-bottom: 16px; color: var(--fnb-error, #dc2626); background: #fef2f2; border-radius: 12px; }
+.fe-feedback-root--warning .fe-feedback-dialog__icon { color: #b45309; background: #fffbeb; }
+.fe-feedback-dialog__message { color: var(--fnb-ink, #17263b); font-size: 14px; line-height: 1.75; overflow-wrap: anywhere; white-space: pre-line; }
+.fe-feedback-dialog__message p { margin: 0 0 12px; }.fe-feedback-dialog__message p:last-child { margin-bottom: 0; }.fe-feedback-dialog__message > svg { display: none; }
+.fe-feedback-dialog__message a { color: var(--fnb-accent, #075acd); }.fe-feedback-dialog__message button:not(.fe-button) { display: inline-flex; align-items: center; min-height: 34px; margin: 12px 0 0; padding: 7px 12px; border: 1px solid var(--fnb-line, #e5eaf1); border-radius: 6px; background: white; color: var(--fnb-accent, #075acd); cursor: pointer; font: inherit; font-size: 13px; }
+.fe-feedback-dialog__message button:not(.fe-button):hover { background: var(--fnb-accent-soft, #e8f1fd); }
+.fe-feedback-dialog .fe-modal__footer { border-top: 0; padding-top: 0; }.fe-feedback-dialog .fe-modal__header { border-bottom: 0; padding-bottom: 0; }

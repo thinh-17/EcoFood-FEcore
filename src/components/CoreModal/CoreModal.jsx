@@ -17,7 +17,7 @@ const SIZE_CLASSES = {
  * form-heavy (multiple fields, tabs); "md" suits a short confirmation or a
  * handful of read-only fields.
  */
-export function CoreModal({ isOpen, onClose, title, children, footer, size = "md", className = "" }) {
+export function CoreModal({ isOpen, onClose, title, children, footer, size = "md", className = "", role = "dialog", descriptionId }) {
   if (!isOpen) {
     return null;
   }
@@ -26,9 +26,10 @@ export function CoreModal({ isOpen, onClose, title, children, footer, size = "md
     <div className="fe-modal-overlay" onClick={onClose}>
       <div
         className={`fe-modal ${SIZE_CLASSES[size] ?? SIZE_CLASSES.md} ${className}`}
-        role="dialog"
+        role={role}
         aria-modal="true"
         aria-label={title}
+        aria-describedby={descriptionId}
         onClick={(event) => event.stopPropagation()}
       >
         <div className="fe-modal__header">

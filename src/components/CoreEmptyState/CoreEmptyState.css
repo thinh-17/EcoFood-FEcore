@@ -13,14 +13,14 @@
   display: grid;
   place-items: center;
   border-radius: 12px;
-  background: #edf5f1;
-  color: var(--fnb-accent, #087f6e);
+  background: #e8f1fd;
+  color: var(--fnb-accent, #075acd);
 }
 
 .fe-empty__title {
   margin: 0 0 9px;
   font-size: 19px;
-  color: var(--fnb-ink, #1b2933);
+  color: var(--fnb-ink, #17263b);
 }
 
 .fe-empty__description {
@@ -28,7 +28,7 @@
   margin: 0 auto;
   font-size: 13px;
   line-height: 1.7;
-  color: var(--fnb-muted, #74818a);
+  color: var(--fnb-muted, #64748b);
 }
 
 .fe-empty__actions {
