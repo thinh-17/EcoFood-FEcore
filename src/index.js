@@ -21,6 +21,8 @@ export { CorePopover } from "./components/CorePopover/CorePopover.jsx";
 export { CoreFeedbackDialog } from "./components/CoreFeedbackDialog/CoreFeedbackDialog.jsx";
 export { CoreFeedbackProvider } from "./components/CoreFeedback/CoreFeedbackProvider.jsx";
 export { CoreFeedbackMessage } from "./components/CoreFeedback/CoreFeedbackMessage.jsx";
+export { CoreToggle } from "./components/CoreToggle/CoreToggle.jsx";
+export { CoreExpansionPanel } from "./components/CoreExpansionPanel/CoreExpansionPanel.jsx";
 
 // hooks
 export { useDisclosure } from "./hooks/useDisclosure.js";
